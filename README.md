@@ -6,7 +6,7 @@ Aplikasi Windows untuk mengambil sample dari pack Yamaha Expansion Manager dan f
 
 Dibuat oleh rryy studios & Tuner Studio.
 
-[**Pesan lewat WhatsApp: 0857-0465-1198**](https://wa.me/6285704651198?text=Halo%2C%20saya%20mau%20YEM%20Extractor)
+[**Download**](https://wa.me/6285704651198?text=Halo%2C%20saya%20mau%20YEM%20Extractor)
 
 [Fitur](#fitur) | [Cara pasang](#cara-pasang) | [Cara pakai](#cara-pakai) | [Tombol cepat](#tombol-cepat) | [Batasan](#batasan)
 
